@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; width: 320px; background: #0b1120; color: #f8fafc; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; padding: 14px; }
+  h1 { margin: 0 0 2px; font-size: 14px; letter-spacing: -0.01em; }
+  .sub { font-size: 11px; color: #94a3b8; margin-bottom: 12px; }
+  .opt { display: flex; align-items: center; gap: 8px; font-size: 12px; color: #e2e8f0; margin-bottom: 8px; background: #0f172a; padding: 8px 10px; border: 1px solid #1e293b; border-radius: 8px; cursor: pointer; }
+  .btn { width: 100%; border: 0; border-radius: 8px; padding: 9px 12px; font-size: 12.5px; font-weight: 800; cursor: pointer; margin-bottom: 8px; }
+  .btn-primary { background: #10b981; color: #042f2e; }
+  .btn-sec { background: #1e293b; color: #f8fafc; border: 1px solid #334155; }
+  .btn:hover { filter: brightness(1.08); }
+  #status { font-size: 11px; color: #6ee7b7; min-height: 16px; margin-top: 2px; }
+  .foot { margin-top: 10px; padding-top: 8px; border-top: 1px solid #1e293b; font-size: 10px; color: #64748b; display: flex; justify-content: space-between; }
+</style>
+</head>
+<body>
+  <h1>AI Chat → Obsidian Markdown</h1>
+  <div class="sub">ChatGPT · Claude · Gemini · 100% Local</div>
+
+  <label class="opt"><input type="checkbox" id="chk-yaml" checked><span>Include Obsidian YAML Frontmatter</span></label>
+  <label class="opt"><input type="checkbox" id="chk-meta" checked><span>Include Source Link &amp; Date</span></label>
+
+  <button class="btn btn-primary" id="btn-dl">Download .md File</button>
+  <button class="btn btn-sec" id="btn-copy">Copy Markdown to Clipboard</button>
+  <button class="btn btn-sec" id="btn-json">Export Raw JSON</button>
+
+  <div id="status">Ready — open any supported AI chat tab.</div>
+  <div class="foot"><span>F Labs Tools v1.0</span><span>Zero Tracking</span></div>
+
+  <script src="formatter.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
